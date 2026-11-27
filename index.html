@@ -4,6 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AMBAK FARM LTD | Growing Together</title>
+  .logo {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
   <style>
     * {
       box-sizing: border-box;
@@ -153,6 +159,45 @@
         min-height: 400px;
       }
     }
+    #livestock {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f5f8f3;
+}
+
+#livestock h2 {
+    color: #1b5e20;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.farm-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.farm-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.farm-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    background: #f5f8f3;
+}
+
+.farm-card h3 {
+    color: #1b5e20;
+    padding: 12px;
+}
   </style>
 </head>
 
@@ -165,7 +210,40 @@
       <a href="#farm">Our Farm</a>
       <a href="#contact">Contact</a>
     </nav>
-  </header>
+  <section id="livestock">
+    <h2>Our Farm</h2>
+    <p>At AMBAK FARM LTD, we are passionate about quality livestock and sustainable farming.</p>
+
+    <div class="farm-gallery">
+
+        <div class="farm-card">
+            <img src="images/cattle1.jpg" alt="Our Cattle">
+            <h3>Cattle</h3>
+        </div>
+
+        <div class="farm-card">
+            <img src="images/goats1.jpg" alt="Our Goats">
+            <h3>Goats</h3>
+        </div>
+
+        <div class="farm-card">
+            <img src="images/sheep1.jpg" alt="Our Sheep">
+            <h3>Sheep</h3>
+        </div>
+
+        <div class="farm-card">
+            <img src="images/mixed-livestock.jpg" alt="Mixed Livestock">
+            <h3>Mixed Livestock</h3>
+        </div>
+
+        <div class="farm-card">
+            <img src="images/poultry1.jpg" alt="Our Poultry">
+            <h3>Poultry</h3>
+        </div>
+
+    </div>
+</section>
+  <img src="logo.jpg.jpeg" alt="AMBAK FARM LTD Logo" class="logo">
 
   <main>
     <div class="hero">
